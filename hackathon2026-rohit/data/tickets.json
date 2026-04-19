@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "text": "I want refund urgently",
+    "order_id": 101,
+    "customer_id": "C1"
+  },
+  {
+    "id": 2,
+    "text": "Order not received",
+    "order_id": 102,
+    "customer_id": "C1"
+  },
+  {
+    "id": 3,
+    "text": "Still waiting for refund",
+    "order_id": 101,
+    "customer_id": "C1"
+  }
+]

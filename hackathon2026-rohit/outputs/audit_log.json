@@ -1,0 +1,190 @@
+# starter file
+{"ticket_id": 1, "data": {"plan": ["get_customer", "get_order", "check_refund_eligibility"]}}
+{"ticket_id": 2, "data": {"plan": ["get_order", "search_knowledge_base"]}}
+{"ticket_id": 2, "data": {"execution": {"get_order": {"status": "delayed", "order_id": 102}, "search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}}
+{"ticket_id": 2, "data": {"decision": {"action": "send_reply", "message": "Issue resolved"}}}
+{"ticket_id": 3, "data": {"plan": ["search_knowledge_base"]}}
+{"ticket_id": 3, "data": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}}
+{"ticket_id": 3, "data": {"decision": {"action": "send_reply", "message": "Issue resolved"}}}
+{"ticket_id": 1, "data": {"execution": {"get_customer": {"name": "Rohit", "tier": "gold"}, "get_order": {"status": "delayed", "order_id": 101}, "check_refund_eligibility": {"eligible": true}}}}
+{"ticket_id": 1, "data": {"decision": {"action": "issue_refund", "confidence": 1.0}}}
+{"ticket_id": 1, "step": {"plan": ["get_customer", "get_order", "check_refund_eligibility"]}}
+{"ticket_id": 2, "step": {"plan": ["get_order", "search_knowledge_base"]}}
+{"ticket_id": 2, "step": {"execution": {"get_order": {"status": "delayed", "order_id": 102}, "search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}}
+{"ticket_id": 2, "step": {"decision": {"action": "send_reply", "message": "Issue resolved"}}}
+{"ticket_id": 3, "step": {"plan": ["search_knowledge_base"]}}
+{"ticket_id": 3, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}}
+{"ticket_id": 3, "step": {"decision": {"action": "send_reply", "message": "Issue resolved"}}}
+{"ticket_id": 1, "step": {"execution": {"get_customer": {"name": "Rohit", "tier": "gold"}, "get_order": "failed", "check_refund_eligibility": {"eligible": true}}}}
+{"ticket_id": 1, "step": {"decision": {"action": "issue_refund", "confidence": 0.5}}}
+{"ticket_id": 1, "step": {"plan": ["get_customer", "get_order", "check_refund_eligibility"]}}
+{"ticket_id": 1, "step": {"execution": {"get_customer": {"name": "Rohit", "tier": "gold"}, "get_order": {"status": "delayed", "order_id": 101}, "check_refund_eligibility": {"eligible": true}}}}
+{"ticket_id": 1, "step": {"decision": {"action": "issue_refund", "confidence": 1.0}}}
+{"ticket_id": 2, "step": {"plan": ["get_order", "search_knowledge_base"]}}
+{"ticket_id": 2, "step": {"execution": {"get_order": {"status": "delayed", "order_id": 102}, "search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}}
+{"ticket_id": 2, "step": {"decision": {"action": "send_reply", "message": "Issue resolved"}}}
+{"ticket_id": 3, "step": {"plan": ["search_knowledge_base"]}}
+{"ticket_id": 3, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}}
+{"ticket_id": 3, "step": {"decision": {"action": "send_reply", "message": "Issue resolved"}}}
+{"ticket_id": 1, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 13:51:20.369058"}
+{"ticket_id": 1, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 13:51:20.372191"}
+{"ticket_id": 2, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 13:51:20.648221"}
+{"ticket_id": 2, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 13:51:20.649222"}
+{"ticket_id": 3, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 13:51:20.883323"}
+{"ticket_id": 3, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 13:51:20.885219"}
+{"ticket_id": 1, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 13:55:14.425412"}
+{"ticket_id": 1, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 13:55:14.427614"}
+{"ticket_id": 1, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 13:55:14.565985"}
+{"ticket_id": 2, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 13:55:14.880534"}
+{"ticket_id": 2, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 13:55:14.882940"}
+{"ticket_id": 2, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 13:55:15.044715"}
+{"ticket_id": 3, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 13:55:15.368728"}
+{"ticket_id": 3, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 13:55:15.370803"}
+{"ticket_id": 3, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 13:55:15.564708"}
+{"ticket_id": 1, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 13:58:56.944974"}
+{"ticket_id": 1, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 13:58:56.945650"}
+{"ticket_id": 1, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 13:58:57.226109"}
+{"ticket_id": 2, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 13:58:57.404466"}
+{"ticket_id": 2, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 13:58:57.406196"}
+{"ticket_id": 2, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 13:58:57.686120"}
+{"ticket_id": 3, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 13:58:57.853746"}
+{"ticket_id": 3, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 13:58:57.855545"}
+{"ticket_id": 3, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 13:58:58.145353"}
+{"ticket_id": 1, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 14:01:23.005525"}
+{"ticket_id": 1, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 14:01:23.006349"}
+{"ticket_id": 1, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 14:01:23.140434"}
+{"ticket_id": 2, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 14:01:23.288209"}
+{"ticket_id": 2, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 14:01:23.289111"}
+{"ticket_id": 2, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 14:01:23.437396"}
+{"ticket_id": 3, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 14:01:23.583081"}
+{"ticket_id": 3, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 14:01:23.583549"}
+{"ticket_id": 3, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 14:01:23.717644"}
+{"ticket_id": 1, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 14:05:52.503417"}
+{"ticket_id": 1, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 14:05:52.504716"}
+{"ticket_id": 1, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 14:05:52.635183"}
+{"ticket_id": 2, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 14:05:52.969153"}
+{"ticket_id": 2, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 14:05:52.969602"}
+{"ticket_id": 2, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 14:05:53.108823"}
+{"ticket_id": 3, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 14:05:53.435727"}
+{"ticket_id": 3, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 14:05:53.436218"}
+{"ticket_id": 3, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 14:05:53.585294"}
+{"ticket_id": 1, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 14:09:37.393768"}
+{"ticket_id": 1, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 14:09:37.394308"}
+{"ticket_id": 1, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 14:09:37.534615"}
+{"ticket_id": 2, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 14:09:37.954121"}
+{"ticket_id": 2, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 14:09:37.954703"}
+{"ticket_id": 2, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 14:09:38.078880"}
+{"ticket_id": 3, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 14:09:38.423186"}
+{"ticket_id": 3, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 14:09:38.423820"}
+{"ticket_id": 3, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 14:09:38.546163"}
+{"ticket_id": 1, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 14:16:37.913750"}
+{"ticket_id": 1, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 14:16:37.914388"}
+{"ticket_id": 1, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 14:16:39.206035"}
+{"ticket_id": 2, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 14:16:39.908760"}
+{"ticket_id": 2, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 14:16:39.909219"}
+{"ticket_id": 2, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 14:16:40.072226"}
+{"ticket_id": 3, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 14:16:40.253757"}
+{"ticket_id": 3, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 14:16:40.254221"}
+{"ticket_id": 3, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 14:16:40.421351"}
+{"ticket_id": 1, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 14:21:09.657735"}
+{"ticket_id": 1, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 14:21:09.658674"}
+{"ticket_id": 1, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 14:21:09.997728"}
+{"ticket_id": 2, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 14:21:10.135873"}
+{"ticket_id": 2, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 14:21:10.136339"}
+{"ticket_id": 2, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 14:21:10.499049"}
+{"ticket_id": 3, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 14:21:10.687569"}
+{"ticket_id": 3, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 14:21:10.688144"}
+{"ticket_id": 3, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 14:21:10.975727"}
+{"ticket_id": 1, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 20:17:52.314088"}
+{"ticket_id": 1, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 20:17:52.316628"}
+{"ticket_id": 1, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 20:17:52.515702"}
+{"ticket_id": 2, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 20:17:52.744745"}
+{"ticket_id": 2, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 20:17:52.746112"}
+{"ticket_id": 2, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 20:17:52.922687"}
+{"ticket_id": 3, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 20:17:53.108866"}
+{"ticket_id": 3, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 20:17:53.110584"}
+{"ticket_id": 3, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 20:17:53.309490"}
+{"ticket_id": 1, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 20:22:20.979716"}
+{"ticket_id": 1, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 20:22:20.981144"}
+{"ticket_id": 1, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 20:22:21.159530"}
+{"ticket_id": 2, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 20:22:21.317631"}
+{"ticket_id": 2, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 20:22:21.319008"}
+{"ticket_id": 2, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 20:22:21.483921"}
+{"ticket_id": 3, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 20:22:21.632417"}
+{"ticket_id": 3, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 20:22:21.633206"}
+{"ticket_id": 3, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 20:22:21.786880"}
+{"ticket_id": 1, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 20:32:14.982246"}
+{"ticket_id": 1, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 20:32:14.984360"}
+{"ticket_id": 1, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 20:32:15.043450"}
+{"ticket_id": 2, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 20:32:15.100125"}
+{"ticket_id": 2, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 20:32:15.102219"}
+{"ticket_id": 2, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 20:32:15.158684"}
+{"ticket_id": 3, "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-18 20:32:15.218142"}
+{"ticket_id": 3, "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 20:32:15.220700"}
+{"ticket_id": 3, "step": {"decision": {"action": "escalate", "confidence": 0.3, "reason": "Low confidence"}}, "timestamp": "2026-04-18 20:32:15.284262"}
+{"ticket_id": 1, "step": {"plan": ["get_order", "check_refund_eligibility"]}, "timestamp": "2026-04-18 20:34:50.021837"}
+{"ticket_id": 2, "step": {"plan": ["get_order", "get_customer", "check_refund_eligibility"]}, "timestamp": "2026-04-18 20:34:50.275169"}
+{"ticket_id": 2, "step": {"execution": {"get_order": {"status": "delayed", "order_id": 102}, "get_customer": {"name": "Rohit", "tier": "gold"}, "check_refund_eligibility": {"eligible": true}}}, "timestamp": "2026-04-18 20:34:50.277062"}
+{"ticket_id": 2, "step": {"decision": {"action": "escalate", "confidence": 0.3}}, "timestamp": "2026-04-18 20:34:51.811313"}
+{"ticket_id": 3, "step": {"plan": ["check_refund_eligibility", "get_order", "search_knowledge_base"]}, "timestamp": "2026-04-18 20:34:51.973500"}
+{"ticket_id": 1, "step": {"execution": {"get_order": {"status": "delayed", "order_id": 101}, "check_refund_eligibility": {"eligible": true}}}, "timestamp": "2026-04-18 20:34:51.975310"}
+{"ticket_id": 1, "step": {"decision": {"action": "escalate", "confidence": 0.3}}, "timestamp": "2026-04-18 20:34:52.762361"}
+{"ticket_id": 3, "step": {"execution": {"check_refund_eligibility": {"eligible": true}, "get_order": {"status": "delayed", "order_id": 101}, "search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 20:34:52.988839"}
+{"ticket_id": 3, "step": {"decision": {"action": "escalate", "confidence": 0.3}}, "timestamp": "2026-04-18 20:34:54.046745"}
+{"ticket_id": 1, "step": {"plan": ["get_order", "check_refund_eligibility"]}, "timestamp": "2026-04-18 20:37:52.353599"}
+{"ticket_id": 1, "step": {"execution": {"get_order": {"status": "delayed", "order_id": 101}, "check_refund_eligibility": {"eligible": true}}}, "timestamp": "2026-04-18 20:37:52.355440"}
+{"ticket_id": 1, "step": {"decision": {"action": "issue_refund", "confidence": 1.0}}, "timestamp": "2026-04-18 20:37:52.606552"}
+{"ticket_id": 2, "step": {"plan": ["get_order", "check_refund_eligibility"]}, "timestamp": "2026-04-18 20:37:52.769934"}
+{"ticket_id": 2, "step": {"execution": {"get_order": {"status": "delayed", "order_id": 102}, "check_refund_eligibility": {"eligible": true}}}, "timestamp": "2026-04-18 20:37:52.772203"}
+{"ticket_id": 2, "step": {"decision": {"action": "issue_refund", "confidence": 1.0}}, "timestamp": "2026-04-18 20:37:52.919858"}
+{"ticket_id": 3, "step": {"plan": ["get_order", "check_refund_eligibility"]}, "timestamp": "2026-04-18 20:37:53.136571"}
+{"ticket_id": 3, "step": {"execution": {"get_order": {"status": "delayed", "order_id": 101}, "check_refund_eligibility": {"eligible": true}}}, "timestamp": "2026-04-18 20:37:54.143441"}
+{"ticket_id": 3, "step": {"decision": {"action": "issue_refund", "confidence": 1.0}}, "timestamp": "2026-04-18 20:37:54.337799"}
+{"ticket_id": 1, "step": {"plan": ["get_order", "check_refund_eligibility", "get_customer"]}, "timestamp": "2026-04-18 21:01:46.539396"}
+{"ticket_id": 1, "step": {"execution": {"get_order": {"status": "delayed", "order_id": 101}, "check_refund_eligibility": {"eligible": true}, "get_customer": {"name": "Rohit", "tier": "gold"}}}, "timestamp": "2026-04-18 21:01:46.541083"}
+{"ticket_id": 1, "step": {"decision": {"action": "send_reply", "confidence": 0.85}}, "timestamp": "2026-04-18 21:01:46.681455"}
+{"ticket_id": 2, "step": {"plan": ["get_order", "check_refund_eligibility", "get_customer"]}, "timestamp": "2026-04-18 21:01:46.830296"}
+{"ticket_id": 2, "step": {"execution": {"get_order": {"status": "delayed", "order_id": 102}, "check_refund_eligibility": {"eligible": true}, "get_customer": {"name": "Rohit", "tier": "gold"}}}, "timestamp": "2026-04-18 21:01:46.832406"}
+{"ticket_id": 2, "step": {"decision": {"action": "send_reply", "confidence": 0.0}}, "timestamp": "2026-04-18 21:01:47.034127"}
+{"ticket_id": 3, "step": {"plan": ["check_refund_eligibility", "get_order", "get_customer"]}, "timestamp": "2026-04-18 21:01:47.235849"}
+{"ticket_id": 3, "step": {"execution": {"check_refund_eligibility": {"eligible": true}, "get_order": {"status": "delayed", "order_id": 101}, "get_customer": {"name": "Rohit", "tier": "gold"}}}, "timestamp": "2026-04-18 21:01:48.241625"}
+{"ticket_id": 3, "step": {"decision": {"action": "send_reply", "confidence": 0.0}}, "timestamp": "2026-04-18 21:01:48.398888"}
+{"ticket_id": 1, "step": {"plan": ["check_refund_eligibility", "get_order", "get_customer"]}, "timestamp": "2026-04-18 21:05:56.512150"}
+{"ticket_id": 1, "step": {"execution": {"check_refund_eligibility": {"eligible": true}, "get_order": {"status": "delayed", "order_id": 101}, "get_customer": {"name": "Rohit", "tier": "gold"}}}, "timestamp": "2026-04-18 21:05:56.514390"}
+{"ticket_id": 1, "step": {"decision": {"action": "send_reply", "confidence": 0.75}}, "timestamp": "2026-04-18 21:05:56.986856"}
+{"ticket_id": 2, "step": {"plan": ["get_order", "check_refund_eligibility", "get_customer"]}, "timestamp": "2026-04-18 21:05:57.160342"}
+{"ticket_id": 2, "step": {"execution": {"get_order": {"status": "delayed", "order_id": 102}, "check_refund_eligibility": {"eligible": true}, "get_customer": {"name": "Rohit", "tier": "gold"}}}, "timestamp": "2026-04-18 21:05:57.161809"}
+{"ticket_id": 2, "step": {"decision": {"action": "send_reply", "confidence": 0.75}}, "timestamp": "2026-04-18 21:05:57.602815"}
+{"ticket_id": 3, "step": {"plan": ["check_refund_eligibility", "get_order", "search_knowledge_base"]}, "timestamp": "2026-04-18 21:05:57.761106"}
+{"ticket_id": 3, "step": {"execution": {"check_refund_eligibility": {"eligible": true}, "get_order": {"status": "delayed", "order_id": 101}, "search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 21:05:57.762922"}
+{"ticket_id": 3, "step": {"decision": {"action": "send_reply", "confidence": 0.75}}, "timestamp": "2026-04-18 21:05:58.117659"}
+{"ticket_id": 1, "step": {"plan": ["check_refund_eligibility", "get_order", "get_customer"]}, "timestamp": "2026-04-18 21:09:16.007506"}
+{"ticket_id": 2, "step": {"plan": ["get_order", "get_customer", "search_knowledge_base"]}, "timestamp": "2026-04-18 21:09:17.235625"}
+{"ticket_id": 3, "step": {"plan": ["check_refund_eligibility", "get_order", "get_customer"]}, "timestamp": "2026-04-18 21:09:17.392506"}
+{"ticket_id": 1, "step": {"execution": {"check_refund_eligibility": {"eligible": true}, "get_order": {"status": "delayed", "order_id": 101}, "get_customer": {"name": "Rohit", "tier": "gold"}}}, "timestamp": "2026-04-18 21:09:17.395251"}
+{"ticket_id": 1, "step": {"decision": {"action": "issue_refund", "confidence": 0.85}}, "timestamp": "2026-04-18 21:09:17.631553"}
+{"ticket_id": 2, "step": {"execution": {"get_order": {"status": "delayed", "order_id": 102}, "get_customer": {"name": "Rohit", "tier": "gold"}, "search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-18 21:09:18.250669"}
+{"ticket_id": 2, "step": {"decision": {"action": "send_reply", "confidence": 0.75}}, "timestamp": "2026-04-18 21:09:18.402225"}
+{"ticket_id": 3, "step": {"execution": {"check_refund_eligibility": {"eligible": true}, "get_order": {"status": "delayed", "order_id": 101}, "get_customer": {"name": "Rohit", "tier": "gold"}}}, "timestamp": "2026-04-18 21:09:18.404610"}
+{"ticket_id": 3, "step": {"decision": {"action": "issue_refund", "confidence": 0.85}}, "timestamp": "2026-04-18 21:09:18.727094"}
+{"ticket_id": "cli_ticket", "step": {"plan": ["get_customer", "check_refund_eligibility", "get_order"]}, "timestamp": "2026-04-18 21:48:50.233456"}
+{"ticket_id": "cli_ticket", "step": {"execution": {"get_customer": {"name": "Rohit", "tier": "gold"}, "check_refund_eligibility": {"eligible": true}, "get_order": {"status": "delayed", "order_id": 123}}}, "timestamp": "2026-04-18 21:48:50.237442"}
+{"ticket_id": "cli_ticket", "step": {"decision": {"action": "issue_refund", "confidence": 0.85}}, "timestamp": "2026-04-18 21:48:51.475469"}
+{"ticket_id": "cli_ticket", "step": {"plan": ["get_customer", "check_refund_eligibility", "get_order"]}, "timestamp": "2026-04-18 21:53:17.153634"}
+{"ticket_id": "cli_ticket", "step": {"execution": {"get_customer": {"name": "Rohit", "tier": "gold"}, "check_refund_eligibility": {"eligible": true}, "get_order": {"status": "delayed", "order_id": 123}}}, "timestamp": "2026-04-18 21:53:18.171578"}
+{"ticket_id": "cli_ticket", "step": {"decision": {"action": "issue_refund", "confidence": 0.85}}, "timestamp": "2026-04-18 21:53:18.501735"}
+{"ticket_id": "cli_ticket", "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-19 20:56:34.730740"}
+{"ticket_id": "cli_ticket", "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-19 20:56:34.736087"}
+{"ticket_id": "cli_ticket", "step": {"decision": {"action": "escalate", "confidence": 0.3}}, "timestamp": "2026-04-19 20:56:34.866939"}
+{"ticket_id": "cli_ticket", "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-19 20:58:14.119289"}
+{"ticket_id": "cli_ticket", "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-19 20:58:14.120919"}
+{"ticket_id": "cli_ticket", "step": {"decision": {"action": "escalate", "confidence": 0.3}}, "timestamp": "2026-04-19 20:58:14.196871"}
+{"ticket_id": "cli_ticket", "step": {"plan": ["search_knowledge_base"]}, "timestamp": "2026-04-19 20:58:31.353983"}
+{"ticket_id": "cli_ticket", "step": {"execution": {"search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-19 20:58:31.355260"}
+{"ticket_id": "cli_ticket", "step": {"decision": {"action": "escalate", "confidence": 0.3}}, "timestamp": "2026-04-19 20:58:31.402182"}
+{"ticket_id": "cli_ticket", "step": {"plan": ["check_refund_eligibility", "get_order", "get_customer"]}, "timestamp": "2026-04-19 20:59:28.065075"}
+{"ticket_id": "cli_ticket", "step": {"execution": {"check_refund_eligibility": {"eligible": true}, "get_order": {"status": "delayed", "order_id": 123}, "get_customer": {"name": "Rohit", "tier": "gold"}}}, "timestamp": "2026-04-19 20:59:30.083098"}
+{"ticket_id": "cli_ticket", "step": {"decision": {"action": "issue_refund", "confidence": 0.85}}, "timestamp": "2026-04-19 20:59:30.602961"}
+{"ticket_id": "cli_ticket", "step": {"plan": ["check_refund_eligibility", "get_order", "search_knowledge_base"]}, "timestamp": "2026-04-19 20:59:42.249491"}
+{"ticket_id": "cli_ticket", "step": {"execution": {"check_refund_eligibility": {"eligible": true}, "get_order": {"status": "delayed", "order_id": 123}, "search_knowledge_base": {"answer": "Your issue is being resolved based on policy"}}}, "timestamp": "2026-04-19 20:59:42.250550"}
+{"ticket_id": "cli_ticket", "step": {"decision": {"action": "issue_refund", "confidence": 0.85}}, "timestamp": "2026-04-19 20:59:42.522326"}
